@@ -1,1 +1,1 @@
-note: steam requires apps to be binaries. use [this tool](https://github.com/amakvana/Bat-2-Exec) to make your batch file a binary.
+note: steam requires apps to be binaries. use [this tool](https://github.com/amakvana/Bat-2-Exec) to make your batch file a binary. also note that before you do that you have to change the "CD" line to CD into your drive manually.
